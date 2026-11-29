@@ -19,9 +19,4 @@ A dynamic category-separated e-commerce storefront and content-based product rec
 - `templates/index.html` — Storefront layout
 - `static/styles.css` & `static/app.js` — Flipkart-inspired UI & interactive filtering
 
-## How to Run
-Using the existing virtual environment from your original `E-commerce` folder:
-```powershell
-C:\Users\pedir\Documents\E-commerce\venv\Scripts\python.exe app.py
-```
-Then open http://127.0.0.1:8000 in your browser (or double-click `run_app.bat`).
+
